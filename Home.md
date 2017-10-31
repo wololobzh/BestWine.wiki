@@ -5,7 +5,7 @@ BestWine is a simple application to discover Kotlin and the extension ANKO.
 ## Model
 fr.eni.bestwine.model contains one data class, inside you can discover :
 * Kotlin POO
- * data class
+** data class
 * val
 * var
 * default parameters
