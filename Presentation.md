@@ -16,19 +16,18 @@ fr.eni.bestwine.model contains one data class, inside you can discover :
 ## DAO
 fr.eni.bestwine.dao contains one dao and utils for to access to database, inside you can discover :
 * Kotlin programmation
+    * singleton
+    * constant
 * Anko SQLite
 * Kdoc
-* Singleton with Kotlin
-* constants
 
 ## Adapters
 fr.eni.bestwine.dao contains an ArrayAdapter, inside you can discover :
 * Kotlin programmation
+    * a default constructor
+    * elvis operator
+    * null safety
 * Anko Commons
-* a default constructor
-* elvis operator
-* null safety
-
 
 ## Activities
 fr.eni.bestwine.dao contains two simples activities, inside you can discover :
