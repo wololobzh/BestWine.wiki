@@ -23,10 +23,11 @@ fr.eni.bestwine.dao contains one dao and utils for to access to database, inside
 ## Adapters
 fr.eni.bestwine.dao contains an ArrayAdapter, inside you can discover :
 * Kotlin programmation
+* Anko Commons
 * a default constructor
 * elvis operator
 * null safety
-* a use of resources with ANKO
+
 
 ## Activities
 fr.eni.bestwine.dao contains two simples activities, inside you can discover :
